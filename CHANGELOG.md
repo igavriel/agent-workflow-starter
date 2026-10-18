@@ -1,5 +1,10 @@
 # Changelog
 
+## 0.6.4 — 2026-10-17
+
+- Rewrote existing-repository installation guidance to specify the target root, shared files to copy, files to merge or omit, and the adoption prompt to run after copying.
+
+
 ## 0.6.3 — 2026-10-17
 
 - Added sanitized source-project examples mapping privacy constraints, product-owner/product-review roles, and bounded main-agent/subagent handoffs to portable configuration.

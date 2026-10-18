@@ -1,12 +1,12 @@
 # Portable Development Workflow
 
-[![Template version](https://img.shields.io/badge/template-0.6.3-blue)](VERSION)
+[![Template version](https://img.shields.io/badge/template-0.6.4-blue)](VERSION)
 [![Agents](https://img.shields.io/badge/agents-Claude%20Code%20%7C%20Codex-6f42c1)](AGENTS.md)
 [![Tasks](https://img.shields.io/badge/tasks-Repository%20Markdown%20%7C%20Jira-0a7ea4)](#systems-of-record)
 [![Knowledge](https://img.shields.io/badge/knowledge-OKF%20Markdown%20%7C%20Notion-3178c6)](#systems-of-record)
 [![Token Optimizer](https://img.shields.io/badge/token%20optimizer-external%20plugin-orange)](https://github.com/alexgreensh/token-optimizer)
 
-Version: `0.6.3` (`VERSION` is authoritative).
+Version: `0.6.4` (`VERSION` is authoritative).
 
 This repository is a small starter for carrying a product-to-delivery workflow into a new project. It supports Claude Code and Codex through thin root entry files and lets each project select task management and knowledge storage independently.
 
@@ -14,12 +14,11 @@ This repository is a small starter for carrying a product-to-delivery workflow i
 
 ### Add it to an existing repository
 
-1. Create a working branch in the target repository and preserve its existing changes.
-2. Copy the starter files from this repo at a reviewed version, excluding this repo's `.git/` and `project.config.yml`.
-3. Merge `AGENTS.md`, `CLAUDE.md`, `README.md`, `.gitignore`, and editor settings with existing files; do not overwrite project guidance or local configuration blindly.
-4. Use the [existing-repository installation guide](docs/INSTALLATION.md) and its ready-to-paste agent prompt to adapt the files, choose task and knowledge authorities, configure OKF validation when applicable, and begin discovery.
-
-The template repository itself cannot update an existing repository automatically. Review the resulting changes in the target repo before merging them.
+1. Open the target repository root—the folder that already contains its `.git/` directory and project files. The template's `workflow/`, `templates/`, `prompts/`, `skills/`, and `scripts/` folders go directly inside this root, not inside a new `agent-workflow-starter/` subfolder.
+2. Copy the shared folders, `project.config.template.yml`, `docs/WORKFLOW.md`, and `docs/THIRD-PARTY-SKILLS.md` from this template. The source-project example `docs/EXAMPLE-FLOWS.md` is optional.
+3. Merge `AGENTS.md`, `CLAUDE.md`, `.gitignore`, `.gitattributes`, `.editorconfig`, `.vscode/settings.json`, and README guidance with existing files. Do not overwrite local instructions, settings, or application files.
+4. Do not copy this template's `.git/`, `VERSION`, `CHANGELOG.md`, or `SOURCE-INVENTORY.md`. Create the target's own `project.config.yml` from `project.config.template.yml` after reviewing the project.
+5. Follow the exact file list and paste-ready adoption prompt in [the existing-repository installation guide](docs/INSTALLATION.md).
 
 ### Start a new repository
 
