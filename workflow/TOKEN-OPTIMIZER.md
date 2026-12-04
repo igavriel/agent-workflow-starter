@@ -35,7 +35,7 @@ The upstream Codex adapter documents an optional hook setup command. It installs
 TOKEN_OPTIMIZER_RUNTIME=codex python3 <installed-plugin-path>/skills/token-optimizer/scripts/measure.py codex-install --project <project-path>
 ```
 
-Review upstream `docs/codex.md` for current profiles and behavior. The upstream setup documentation requires Python 3.9 or later. Use the plugin's currently documented default profile unless the project has a concrete reason to choose another.
+Review the upstream [Codex documentation](https://github.com/alexgreensh/token-optimizer/blob/main/docs/codex.md) for current profiles and behavior. The upstream setup documentation requires Python 3.9 or later. Use the plugin's currently documented default profile unless the project has a concrete reason to choose another.
 
 ## Workflow use and records
 

@@ -1,12 +1,12 @@
 # Portable Development Workflow
 
-[![Template version](https://img.shields.io/badge/template-0.6.4-blue)](VERSION)
+[![Template version](https://img.shields.io/badge/template-0.6.5-blue)](VERSION)
 [![Agents](https://img.shields.io/badge/agents-Claude%20Code%20%7C%20Codex-6f42c1)](AGENTS.md)
 [![Tasks](https://img.shields.io/badge/tasks-Repository%20Markdown%20%7C%20Jira-0a7ea4)](#systems-of-record)
 [![Knowledge](https://img.shields.io/badge/knowledge-OKF%20Markdown%20%7C%20Notion-3178c6)](#systems-of-record)
 [![Token Optimizer](https://img.shields.io/badge/token%20optimizer-external%20plugin-orange)](https://github.com/alexgreensh/token-optimizer)
 
-Version: `0.6.4` (`VERSION` is authoritative).
+Version: `0.6.5` (`VERSION` is authoritative).
 
 This repository is a small starter for carrying a product-to-delivery workflow into a new project. It supports Claude Code and Codex through thin root entry files and lets each project select task management and knowledge storage independently.
 

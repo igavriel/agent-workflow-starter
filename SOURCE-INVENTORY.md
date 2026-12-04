@@ -2,6 +2,8 @@
 
 ## Reusable source mapping
 
+The **Source** column lists paths in the original source project. They do not exist in this repository and are kept only as provenance; the **Exported component** column names the files that do exist here.
+
 | Source | Exported component | Treatment |
 |---|---|---|
 | `CLAUDE.md` | `workflow/OPERATING-MODEL.md`, both root entry files, `SOURCE-INVENTORY.md` | Extracted product-to-delivery lifecycle, scope/approval boundaries, focused context loading, review/verification, and handoff; project paths, finance rules, stack, commands, vendors, agent model names, and usage hooks are excluded or made configurable. |

@@ -1,5 +1,10 @@
 # Changelog
 
+## 0.6.5 — 2026-12-04
+
+- Added MIT `LICENSE`.
+- Clarified that `SOURCE-INVENTORY.md` source paths are provenance from the original project, and linked the upstream Codex documentation in `workflow/TOKEN-OPTIMIZER.md`.
+
 ## 0.6.4 — 2026-10-17
 
 - Rewrote existing-repository installation guidance to specify the target root, shared files to copy, files to merge or omit, and the adoption prompt to run after copying.
